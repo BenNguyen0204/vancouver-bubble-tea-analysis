@@ -45,7 +45,7 @@ I'm treating this as if I were helping someone decide where to open a new bubble
 
 ![Power BI dashboard](docs/dashboard.png)
 
-Open `dashboard/vancouver-bubble-tea-analysis.pbip` in Power BI Desktop and click **Refresh now**. If it asks how to sign in to GitHub, choose **Anonymous**. It reads the two result files in `data/clean/` from this repo, so you don't need to run the notebooks first.
+Download [`dashboard/vancouver-bubble-tea-analysis.pbix`](dashboard/vancouver-bubble-tea-analysis.pbix) and open it in Power BI Desktop. The data is already inside. To update it, click **Refresh**. If it asks how to sign in to GitHub, choose **Anonymous**. It reads the two result files in `data/clean/` from this repo, so you don't need to run the notebooks first.
 
 ## Caveats
 
@@ -68,7 +68,7 @@ The [report](docs/insights_report.pdf) has the full write-up, and [docs/notes.md
 - `notebooks/06_survival` works out 3-year survival from each shop's first and last licensed year. Shops from 2013 are left out because the data starts there and I can't tell when they opened.
 - `notebooks/07_census` adds up the population aged 15 to 34 for each area and ranks the areas. The City hasn't published a 2021 census file by local area, so I added up Statistics Canada's small census areas. My total is 662,789, against the official 662,248.
 - `notebooks/08_map` draws the map and charts in `docs/`.
-- `dashboard/` is the Power BI project: two tables (shops and areas) joined on area, and four DAX measures. I checked its numbers against the notebooks.
+- `dashboard/` has the Power BI file: two tables (shops and areas) joined on area, and four DAX measures. I checked its numbers against the notebooks.
 
 ## Running it
 
@@ -81,7 +81,7 @@ python src/download_data.py
 
 Then run the notebooks in order (01 to 08), or run `python src/run.py 02 03 04 05 06 07 08`. My labels are already in `data/labels/`, so you don't need to label anything yourself.
 
-The dashboard reads the data from GitHub, so new results only show up there after `data/clean/shops_with_areas.csv` and `data/clean/area_summary.csv` are pushed.
+The dashboard reads the data from GitHub, so new results only show up there after `data/clean/shops_with_areas.csv` and `data/clean/area_summary.csv` are pushed and you refresh and save the file.
 
 ## Data
 

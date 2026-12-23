@@ -1,3 +1,0 @@
-relationship shops_to_areas
-	fromColumn: shops.area
-	toColumn: areas.area
