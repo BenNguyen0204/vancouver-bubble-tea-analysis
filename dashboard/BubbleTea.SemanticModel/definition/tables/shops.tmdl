@@ -65,7 +65,7 @@ table shops
 		mode: import
 		source =
 				let
-					Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/BenNguyen0204/VancouverBubbleTeaAnalysis/main/data/clean/shops_with_areas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/BenNguyen0204/vancouver-bubble-tea-analysis/main/data/clean/shops_with_areas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
 					Columns = Table.SelectColumns(Headers, {"shop_key", "year", "businessname", "businesstradename", "status", "licensed", "area"}),
 					Types = Table.TransformColumnTypes(Columns, {{"shop_key", type text}, {"year", Int64.Type}, {"businessname", type text}, {"businesstradename", type text}, {"status", type text}, {"licensed", type logical}, {"area", type text}}, "en-US"),

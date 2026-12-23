@@ -73,8 +73,8 @@ The [report](docs/insights_report.pdf) has the full write-up, and [docs/notes.md
 ## Running it
 
 ```bash
-git clone https://github.com/BenNguyen0204/VancouverBubbleTeaAnalysis.git
-cd VancouverBubbleTeaAnalysis
+git clone https://github.com/BenNguyen0204/vancouver-bubble-tea-analysis.git
+cd vancouver-bubble-tea-analysis
 pip install -r requirements.txt
 python src/download_data.py
 ```
