@@ -4,7 +4,7 @@
   "artifacts": [
     {
       "report": {
-        "path": "BubbleTea.Report"
+        "path": "vancouver-bubble-tea-analysis.Report"
       }
     }
   ],

@@ -45,7 +45,7 @@ I'm treating this as if I were helping someone decide where to open a new bubble
 
 ![Power BI dashboard](docs/dashboard.png)
 
-Open `dashboard/BubbleTea.pbip` in Power BI Desktop and click **Refresh now**. If it asks how to sign in to GitHub, choose **Anonymous**. It reads the two result files in `data/clean/` from this repo, so you don't need to run the notebooks first.
+Open `dashboard/vancouver-bubble-tea-analysis.pbip` in Power BI Desktop and click **Refresh now**. If it asks how to sign in to GitHub, choose **Anonymous**. It reads the two result files in `data/clean/` from this repo, so you don't need to run the notebooks first.
 
 ## Caveats
 
